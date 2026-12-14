@@ -1519,7 +1519,7 @@ bool CopyVar(NcVar** newvar, NcVar* oldvar, NcFile* theOutFile, long* dimension_
 		return false;
 	}
 
-	auto values = ::Values<float>(oldvar, dimension_length);
+	auto values = ::Values<double>(oldvar, dimension_length);
 
 	if (!(*newvar)->put(values.data(), dimension_length))
 	{
